@@ -3,7 +3,7 @@ title: "Wat is die obsessie van AI-bedrijven met nutteloze dingen?"
 date: 2026-12-18
 description: "Hoeveel restaurantreserveringen hebben we nodig?"
 tags: [ai]
-draft: true
+draft: false
 ---
 
 ## De lancering van Operator
