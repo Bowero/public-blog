@@ -9,3 +9,8 @@ draft: true               # true = alleen zichtbaar bij `npm run dev`, niet live
 ---
 
 Schrijf hier je post in Markdown.
+
+Voetnoot nodig? Zet een verwijzing in de tekst[^1] en schrijf de noot ergens
+in het bestand (meestal onderaan). Nummering gaat automatisch.
+
+[^1]: Dit is de tekst van de voetnoot.

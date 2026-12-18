@@ -31,3 +31,15 @@ h1 { line-height: 1.25; }
 pre { padding: 1rem; overflow-x: auto; border-radius: 6px; }
 img { max-width: 100%; height: auto; }
 footer { margin-top: 4rem; }
+
+/* Voetnoten */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+sup a[data-footnote-ref] { text-decoration: none; padding: 0 0.1em; }
+sup a[data-footnote-ref]::before { content: '['; }
+sup a[data-footnote-ref]::after { content: ']'; }
+section.footnotes { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--muted); font-size: 0.9rem; color: var(--muted); }
+section.footnotes ol { padding-left: 1.25rem; }
+section.footnotes li p { margin: 0.25rem 0; }
+a[data-footnote-backref] { text-decoration: none; margin-left: 0.25rem; }
+:target { scroll-margin-top: 1.5rem; }
+li:target { background: color-mix(in srgb, var(--accent) 12%, transparent); border-radius: 4px; }
