@@ -2,7 +2,7 @@
 title: "Toetsing in het AI-tijdperk"
 date: 2026-12-15
 description: "In het hbo kiezen we vaak voor het opleveren van beroepsproducten. Is dat nog wel verstandig?"
-tags: [onderwijs]
+tags: [onderwijs, ai]
 draft: false
 ---
 
