@@ -2,7 +2,7 @@
 
 Persoonlijke blog, gebouwd met [Astro](https://astro.build) en gehost op GitHub Pages.
 
-Live: https://bowero.github.io/public-blog/
+Live: https://robinmartijn.nl/
 
 ## Lokaal draaien
 
@@ -10,7 +10,7 @@ Vereist Node.js 22.23 of nieuwer.
 
 ```sh
 npm install
-npm run dev       # http://localhost:4321/public-blog/ (concepten zichtbaar)
+npm run dev       # http://localhost:4321/ (concepten zichtbaar)
 npm run build     # bouwt de site naar dist/
 npm run preview   # bekijk de gebouwde site
 ```
@@ -45,7 +45,7 @@ src/
   pages/              Routes: home, posts, tags, rss.xml
   styles/global.css   Opmaak
   consts.ts           Sitetitel en omschrijving
-astro.config.mjs      Site-URL en base-path voor GitHub Pages
+astro.config.mjs      Site-URL (eigen domein)
 .github/workflows/    Deploy naar GitHub Pages
 ```
 
@@ -54,4 +54,4 @@ astro.config.mjs      Site-URL en base-path voor GitHub Pages
 Elke push naar `main` start `.github/workflows/deploy.yml`, die de site bouwt en op GitHub Pages zet.
 Eenmalig nodig: zet in de repo onder **Settings → Pages → Build and deployment → Source** de bron op **GitHub Actions**.
 
-Eigen domein? Pas `site` aan in `astro.config.mjs`, haal `base` weg en voeg een `public/CNAME`-bestand toe met het domein.
+Het eigen domein (robinmartijn.nl) staat in de Pages-instellingen; een `public/CNAME` is niet nodig omdat de site via Actions wordt gedeployed. Verander je ooit van domein, pas dan `site` aan in `astro.config.mjs`.
